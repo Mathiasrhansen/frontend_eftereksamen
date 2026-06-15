@@ -107,7 +107,7 @@ const Hero = () => {
         }}
       >
         <Herobtn text="view events" link="/events" />
-        <HeroCTA text="Book table" link="/" />
+        <HeroCTA text="Book table" link="/reservations" />
       </motion.div>
     </div>
   );

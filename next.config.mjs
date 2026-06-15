@@ -4,6 +4,12 @@ const nextConfig = {
     unoptimized: true,
     remotePatterns: [
       {
+        protocol: "http",
+        hostname: "localhost",
+        port: "4000",
+        pathname: "/**",
+      },
+      {
         protocol: "https",
         hostname: "night-club-api-2026-u759.onrender.com",
       },

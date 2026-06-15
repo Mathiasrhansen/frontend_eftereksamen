@@ -1,4 +1,7 @@
+"use client";
+
 import Image from "next/image";
+import { motion } from "framer-motion";
 import FooterParagraph from "./FooterParagraph";
 import FooterContent from "./FooterContent";
 import Iconbtn from "./Iconbtn";
@@ -71,21 +74,21 @@ const Footer = () => {
         <div className="flex flex-col items-center gap-3 order-1 md:order-2">
           <p>Stay Connected With Us</p>
           <div className="flex flex-row gap-3">
-            <Link
-              href={"https://www.facebook.com/"}
-            >
-              <Iconbtn icon={FaFacebookF} />
-            </Link>
-            <Link
-              href={"https://www.snapchat.com/"}
-            >
-              <Iconbtn icon={FaSnapchatGhost} />
-            </Link>
-            <Link
-              href={"https://www.instagram.com/"}
-            >
-              <Iconbtn icon={FaInstagram} />
-            </Link>
+            <motion.div whileHover={{ scale: 1.15 }} whileTap={{ scale: 0.9 }}>
+              <Link href={"https://www.facebook.com/"}>
+                <Iconbtn icon={FaFacebookF} />
+              </Link>
+            </motion.div>
+            <motion.div whileHover={{ scale: 1.15 }} whileTap={{ scale: 0.9 }}>
+              <Link href={"https://www.snapchat.com/"}>
+                <Iconbtn icon={FaSnapchatGhost} />
+              </Link>
+            </motion.div>
+            <motion.div whileHover={{ scale: 1.15 }} whileTap={{ scale: 0.9 }}>
+              <Link href={"https://www.instagram.com/"}>
+                <Iconbtn icon={FaInstagram} />
+              </Link>
+            </motion.div>
           </div>
         </div>
         <div className="md:justify-self-end self-end order-3">
