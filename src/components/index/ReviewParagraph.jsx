@@ -1,6 +1,7 @@
 import { getImageUrl } from "@/lib/getImageUrl";
 
 import Image from "next/image";
+import { motion } from "framer-motion";
 
 import Iconbtn from "../Iconbtn";
 import { FaFacebookF } from "react-icons/fa";
@@ -24,15 +25,21 @@ const ReviewParagraph = ({ reviews, activeReview }) => {
         {currentReview.content}
       </p>
       <div className="flex gap-5 my-10">
-        <Link href={currentReview.facebook}>
-          <Iconbtn icon={FaFacebookF}></Iconbtn>
-        </Link>
-        <Link href={currentReview.twitter}>
-          <Iconbtn icon={FaTwitter}></Iconbtn>
-        </Link>
-        <Link href={"https://www.snapchat.com/"}>
-          <Iconbtn icon={FaSnapchatGhost}></Iconbtn>
-        </Link>
+        <motion.div whileHover={{ scale: 1.15 }} whileTap={{ scale: 0.9 }}>
+          <Link href={currentReview.facebook}>
+            <Iconbtn icon={FaFacebookF}></Iconbtn>
+          </Link>
+        </motion.div>
+        <motion.div whileHover={{ scale: 1.15 }} whileTap={{ scale: 0.9 }}>
+          <Link href={currentReview.twitter}>
+            <Iconbtn icon={FaTwitter}></Iconbtn>
+          </Link>
+        </motion.div>
+        <motion.div whileHover={{ scale: 1.15 }} whileTap={{ scale: 0.9 }}>
+          <Link href={"https://www.snapchat.com/"}>
+            <Iconbtn icon={FaSnapchatGhost}></Iconbtn>
+          </Link>
+        </motion.div>
       </div>
     </div>
   );
